@@ -428,6 +428,7 @@ export const Books = [
     characters: [
       { name: "MarfaArt", img: "/characters/MarfaART.png" },
       { name: "NestorArt", img: "/characters/NestorART.png" },
+      { name: "MarfaWinterArt", img: "/characters/Winter_Marfa.png" },
       { name: "MarfaArt2", img: "/characters/MarfaART2.png" },
       { name: "MarfaArt3", img: "/characters/MarfaArt3.JPG" },
       { name: "NestorArt3", img: "/characters/NestorArt3.JPG" },
