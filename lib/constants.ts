@@ -85,7 +85,7 @@ export const Books = [
     seriesUrl: "/series/the_northern_sea_legacy",
     imageUrl: "/covers/queen_of_archers.png",
     amazonUrl: "https://www.amazon.com/dp/B0G34GYJKH",
-    appleBooksUrl: "http://books.apple.com/us/book/id6755674366",
+    //appleBooksUrl: "http://books.apple.com/us/book/id6755674366",
     koboUrl: "https://www.kobo.com/ww/en/ebook/queen-of-archers",
     blurb:
       "A story about real, mature love — steady, quiet, unbroken — the kind that endures when fate tests you again and again, in a deeply character-driven journey set in a medieval world without magic. \n It is a tale of right and wrong decisions, of the consequences that carve a person into who they become — a subtle, psychological novel about choices, resilience, loss, pain, courage, and the fragile strength of hope. It portrays life as it truly is: turbulent, complex, imperfect, and deeply human — an emotional story about fate and consequence. \n Everything changes. Everything passes — both the good and the painful. \n But love remains. \n Always.",
@@ -126,7 +126,7 @@ export const Books = [
     seriesUrl: "/series/the_northern_sea_legacy",
     imageUrl: "/covers/the_kings_path.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0G5PN5VLJ",
-    appleBooksUrl: "http://books.apple.com/us/book/id6756275905",
+    //appleBooksUrl: "http://books.apple.com/us/book/id6756275905",
     koboUrl: "https://www.kobo.com/ww/en/ebook/the-king-s-path-1",
     blurb:
       "A story about the lonely, thorn-filled road that shapes a future king — a quiet, psychological prequel set in a medieval world without magic. \n It is a tale of the weight of family, of imperfect bonds and unspoken wounds, of choices that carry a price and of a destiny formed long before one dares to claim it. A novel about solitude, resilience, responsibility, and the fragile strength it takes to keep moving forward when the world demands more than you have to give. \n It portrays growing up as it truly is: uneven, painful, uncertain, yet profoundly human — an emotional story about the cost of becoming oneself. \n Everything tests you. Everything leaves its mark — both the kind and the cruel. \n But the road remains. \n And one must walk it.",
@@ -156,7 +156,7 @@ export const Books = [
     seriesUrl: "/series/the_northern_sea_legacy",
     imageUrl: "/covers/legacy_of_the_northern_sea.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GDQBVHG8",
-    appleBooksUrl: "http://books.apple.com/us/book/id6757261546",
+    //appleBooksUrl: "http://books.apple.com/us/book/id6757261546",
     koboUrl: "https://www.kobo.com/ww/en/ebook/legacy-of-the-northern-sea",
     blurb:
       "A story about the search for oneself — for a place, a voice, and a path of one’s own — a quiet, psychological continuation set in a medieval world without magic. \n It is a tale of inner struggle, of demons that dwell within and prove more frightening than any external threat; of power and duty, and the weight they place upon the soul — a novel about responsibility, loss of self, and the fragile courage it takes to remain whole beneath expectations that were never chosen. \n It speaks of changing generations and newly forged alliances, of children who inherit not only crowns and titles, but the consequences of choices made long before them. It portrays growth and self-discovery as they truly are: uncertain, painful, and deeply human — an emotional story about legacy, identity, and the cost of becoming oneself. \n The past remains. The past shapes — and wounds. \n It walks beside them, carried in memory and blood. \n And they must learn to let it go.",
