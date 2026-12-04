@@ -598,6 +598,14 @@ export const storyImages = [
 ];
 
 export const news = [
+    {
+  id: "news2",
+  title: "No One’s — St. Nicholas Day Special!",
+  descriprion:
+    "Celebrate Ukrainian St. Nicholas Day with No One’s. Get the ebook for just $0.99! \n Amazon: December 4–6. Kobo: December 5–6. Apple Books: contact me for a promo code.",
+  imageUrl: "/covers/no_ones.jpg",
+  link: "/books/no_ones",
+},
   {
     id: "news1",
     title: "Mirabelle — Pre-Order Now Open!",
