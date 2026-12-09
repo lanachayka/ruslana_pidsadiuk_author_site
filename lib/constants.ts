@@ -277,6 +277,8 @@ export const Books = [
     seriesUrl: "/series/before_the_eyes",
     imageUrl: "/covers/before_the_eyes_of_doubt.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GS3K6PKP",
+    appleBooksUrl: "http://books.apple.com/us/book/id6843644857",
+    koboUrl: "https://www.kobo.com/ww/en/ebook/before-the-eyes-of-doubt",
     blurb:
       "This is a story about the weight of doubt and the choices that shape our lives. \n About a world that is never simply black or white — because every human heart lives in the quiet space between. \n It follows two people whose lives continue to intertwine at the edge of fate, as if destiny keeps bringing them together for a reason. \n A story about fear. About the hardest decisions a person can make. \n And about a love so powerful that its greatest act is not holding on — \n but letting go.",
     quotes: [
@@ -600,9 +602,9 @@ export const storyImages = [
 export const news = [
     {
   id: "news2",
-  title: "No One’s — St. Nicholas Day Special!",
+  title: "No One’s — December Special!",
   descriprion:
-    "Celebrate Ukrainian St. Nicholas Day with No One’s. Get the ebook for just $0.99! \n Amazon: December 4–6. Kobo: December 5–6. Apple Books: contact me for a promo code.",
+    "Get the ebook for just $0.99 on Amazon.",
   imageUrl: "/covers/no_ones.jpg",
   link: "/books/no_ones",
 },
