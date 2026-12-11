@@ -381,6 +381,8 @@ export const Books = [
     seriesUrl: "/series/before_the_eyes",
     imageUrl: "/covers/before_the_eyes_of_memories.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0H517G6HH",
+    appleBooksUrl: "http://books.apple.com/us/book/id6845434222",
+    koboUrl: "https://www.kobo.com/ww/en/ebook/before-the-eyes-of-memories",
     blurb:
       "This is more than the final story of the series. \n It is its final note. A chance to say goodbye. \n After that, only memories remain. \n Memories that are comforting and painful, gentle and unsettling, joyful and heartbreaking. Yet no matter what they are, they are worth holding on to. \n Worth cherishing. \n Worth carrying with us long after the story ends.",
     quotes: [
