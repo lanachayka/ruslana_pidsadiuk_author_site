@@ -222,7 +222,7 @@ export const Books = [
     firstPage:
       "I am here to tell my story. One you will probably not believe — and I don’t care. \n Is my life interesting? No. Ordinary. \n Is it better than yours? Maybe. Or maybe — even worse. \n Have I succeeded? In some ways, yes. In others, no. Nothing special. \n So why am I telling this, and why should you read it? A fair question. Well, my answer is simple — I am not chasing uniqueness, fame, awards or applause. \n I follow only one religion — the truth.",
     characters: [
-      { name: "Kira", img: "/characters/Kira.png" },
+      { name: "Kira", img: "/characters/Kira.jpg" },
       { name: "Claude", img: "/characters/Claude.png" },
       { name: "Charlie", img: "/characters/Charlie.png" },
     ],
