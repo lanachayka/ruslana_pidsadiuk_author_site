@@ -86,7 +86,7 @@ export const Books = [
     imageUrl: "/covers/queen_of_archers.png",
     amazonUrl: "https://www.amazon.com/dp/B0G34GYJKH",
     //appleBooksUrl: "http://books.apple.com/us/book/id6755674366",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/queen-of-archers",
+    koboUrl: "https://www.kobo.com/us/en/ebook/queen-of-archers",
     blurb:
       "A story about real, mature love — steady, quiet, unbroken — the kind that endures when fate tests you again and again, in a deeply character-driven journey set in a medieval world without magic. \n It is a tale of right and wrong decisions, of the consequences that carve a person into who they become — a subtle, psychological novel about choices, resilience, loss, pain, courage, and the fragile strength of hope. It portrays life as it truly is: turbulent, complex, imperfect, and deeply human — an emotional story about fate and consequence. \n Everything changes. Everything passes — both the good and the painful. \n But love remains. \n Always.",
     quotes: [
@@ -127,7 +127,7 @@ export const Books = [
     imageUrl: "/covers/the_kings_path.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0G5PN5VLJ",
     //appleBooksUrl: "http://books.apple.com/us/book/id6756275905",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/the-king-s-path-1",
+    koboUrl: "https://www.kobo.com/us/en/ebook/the-king-s-path-1",
     blurb:
       "A story about the lonely, thorn-filled road that shapes a future king — a quiet, psychological prequel set in a medieval world without magic. \n It is a tale of the weight of family, of imperfect bonds and unspoken wounds, of choices that carry a price and of a destiny formed long before one dares to claim it. A novel about solitude, resilience, responsibility, and the fragile strength it takes to keep moving forward when the world demands more than you have to give. \n It portrays growing up as it truly is: uneven, painful, uncertain, yet profoundly human — an emotional story about the cost of becoming oneself. \n Everything tests you. Everything leaves its mark — both the kind and the cruel. \n But the road remains. \n And one must walk it.",
     quotes: [
@@ -157,7 +157,7 @@ export const Books = [
     imageUrl: "/covers/legacy_of_the_northern_sea.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GDQBVHG8",
     //appleBooksUrl: "http://books.apple.com/us/book/id6757261546",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/legacy-of-the-northern-sea",
+    koboUrl: "https://www.kobo.com/us/en/ebook/legacy-of-the-northern-sea",
     blurb:
       "A story about the search for oneself — for a place, a voice, and a path of one’s own — a quiet, psychological continuation set in a medieval world without magic. \n It is a tale of inner struggle, of demons that dwell within and prove more frightening than any external threat; of power and duty, and the weight they place upon the soul — a novel about responsibility, loss of self, and the fragile courage it takes to remain whole beneath expectations that were never chosen. \n It speaks of changing generations and newly forged alliances, of children who inherit not only crowns and titles, but the consequences of choices made long before them. It portrays growth and self-discovery as they truly are: uncertain, painful, and deeply human — an emotional story about legacy, identity, and the cost of becoming oneself. \n The past remains. The past shapes — and wounds. \n It walks beside them, carried in memory and blood. \n And they must learn to let it go.",
     quotes: [
@@ -186,7 +186,7 @@ export const Books = [
     imageUrl: "/covers/new_land.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GX32LFBG",
     appleBooksUrl: "http://books.apple.com/us/book/id6814375799",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/new-land-1",
+    koboUrl: "https://www.kobo.com/us/en/ebook/new-land-1",
     blurb:
       "What awaited Rowen in the New Land? \n What did he learn? \n What did he see? \n Who did he meet? \n What did he discover about himself? \n And how did he become a discovery for others? \n This story holds the answers.",
     quotes: [
@@ -210,7 +210,7 @@ export const Books = [
     imageUrl: "/covers/i_see_you.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GHQRW4LK",
     appleBooksUrl: "http://books.apple.com/us/book/id6814214322",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/i-see-you-70",
+    koboUrl: "https://www.kobo.com/us/en/ebook/i-see-you-70",
     blurb:
       "This is a raw, deeply honest story about what comes after loss. \n About love that doesn’t disappear — even when it has nowhere to go. About the choices we make when there is no right answer. \n And about the quiet strength it takes to keep living. \n Told from a first-person perspective, this book follows a woman who has fallen and stood up more than once. \n She has loved and lost, crossed lines, made mistakes — and learned to live with the consequences of her decisions. \n This is a story about grief, fear, and guilt. \n About the moments when staying human means breaking the rules. \n About love — quiet, complicated, imperfect — that does not promise happiness, but gives the strength to move forward. \n This is not a story about easy healing. \n It is a story about choosing life — again and again — even when it hurts.",
     quotes: [
@@ -234,7 +234,7 @@ export const Books = [
     imageUrl: "/covers/the_most_precious_gift.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GP16P69F",
     appleBooksUrl: "http://books.apple.com/us/book/id6835092590",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/the-most-precious-gift-3",
+    koboUrl: "https://www.kobo.com/us/en/ebook/the-most-precious-gift-3",
     blurb:
       "This is a story about a world where gods live beside humans — not always visible, but always present. \n When the boundaries between heaven and earth are crossed, everyone feels the consequences. \n Old wounds do not simply disappear. Jealousy does not burn without leaving a trace. Love does not pass without change. \n This is not a story about the battle between good and evil. Nor about heroes and villains. \n It is a story about choice. About responsibility for one’s feelings. About the truth that even gods are not immune to mistakes. \n And about love — a gift that can create and destroy at the same time. \n A quiet mythological drama about the fragile balance between light and darkness.",
     quotes: [
@@ -278,7 +278,7 @@ export const Books = [
     imageUrl: "/covers/before_the_eyes_of_doubt.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GS3K6PKP",
     appleBooksUrl: "http://books.apple.com/us/book/id6843644857",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/before-the-eyes-of-doubt",
+    koboUrl: "https://www.kobo.com/us/en/ebook/before-the-eyes-of-doubt",
     blurb:
       "This is a story about the weight of doubt and the choices that shape our lives. \n About a world that is never simply black or white — because every human heart lives in the quiet space between. \n It follows two people whose lives continue to intertwine at the edge of fate, as if destiny keeps bringing them together for a reason. \n A story about fear. About the hardest decisions a person can make. \n And about a love so powerful that its greatest act is not holding on — \n but letting go.",
     quotes: [
@@ -311,7 +311,7 @@ export const Books = [
     seriesUrl: "/series/before_the_eyes",
     imageUrl: "/covers/before_the_eyes_of_passion.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0GHV5LWTK",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/before-the-eyes-of-passion",
+    koboUrl: "https://www.kobo.com/us/en/ebook/before-the-eyes-of-passion",
     appleBooksUrl: "http://books.apple.com/us/book/id6814188597",
     blurb:
       "This is a story of passion on the edge of obsession. \n Emotional, honest, without embellishment. \n About those who fought for their feelings. And for the right to be together. \n About two hearts searching for their way to each other — through pain, mistakes, and time. \n About a bond strong enough to endure centuries. \n This is a story of passion. Wild. Powerful. Destructive. \n And about the fact that passion doesn’t have to be abandoned — \n it can be controlled.",
@@ -346,7 +346,7 @@ export const Books = [
     imageUrl: "/covers/before_the_eyes_of_eternity.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0H26RCQGK",
     appleBooksUrl: "http://books.apple.com/us/book/id6835082933",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/before-the-eyes-of-eternity",
+    koboUrl: "https://www.kobo.com/us/en/ebook/before-the-eyes-of-eternity",
     blurb:
       "This is a story about eternity. \n About the long and winding road that walks beside it. \n About the choices we make, and the moments that leave their marks on us forever. \n About love, loss, power, freedom, and the quiet weight of memory. \n About learning to accept both yourself and the people who change your life. \n It follows a woman who lived through centuries, crossed entire eras beside others, and still managed to remain herself. \n A story about the fear of eternity. \n And about the quiet realization that came after all the pain, all the years, and all the goodbyes — that even before the eyes of eternity, everything is still in our hands.",
     quotes: [
@@ -382,7 +382,7 @@ export const Books = [
     imageUrl: "/covers/before_the_eyes_of_memories.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0H517G6HH",
     appleBooksUrl: "http://books.apple.com/us/book/id6845434222",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/before-the-eyes-of-memories",
+    koboUrl: "https://www.kobo.com/us/en/ebook/before-the-eyes-of-memories",
     blurb:
       "This is more than the final story of the series. \n It is its final note. A chance to say goodbye. \n After that, only memories remain. \n Memories that are comforting and painful, gentle and unsettling, joyful and heartbreaking. Yet no matter what they are, they are worth holding on to. \n Worth cherishing. \n Worth carrying with us long after the story ends.",
     quotes: [
@@ -411,7 +411,7 @@ export const Books = [
     subtitle: "Ukranian Folk Romance",
     imageUrl: "/covers/no_ones.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0H1JMJHLJ",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/no-one-s",
+    koboUrl: "https://www.kobo.com/us/en/ebook/no-one-s",
     appleBooksUrl: "http://books.apple.com/us/book/id6813937236",
     blurb:
       "Near a dense forest stands a lonely house. It is home to Marfa — a healer, a midwife, and a stubborn woman who has spent her entire life believing that she belongs to no one. \n But fate has a habit of telling its own stories. \n One day, among the forest paths, Marfa finds a wounded stranger. A man who has lost his home, his past, and a part of himself. A man who has become nobody. \n Thus begins the story of two people who were never looking for love. A story of trust, care, and finding a home where they least expected it. \n Filled with Ukrainian folklore, folk beliefs, forest legends, traditions, and the rhythms of rural life, No One's is a warm and comforting story about two stubborn souls who crossed paths and, once they did, could no longer let go.",
@@ -476,7 +476,7 @@ export const Books = [
     seriesUrl: "/series/bound_by_the_sea",
     imageUrl: "/covers/mirabelle.jpg",
     amazonUrl: "https://www.amazon.com/dp/B0HKNMNFW2",
-    koboUrl: "https://www.kobo.com/ww/en/ebook/mirabelle-13",
+    koboUrl: "https://www.kobo.com/us/en/ebook/mirabelle-13",
     appleBooksUrl: "http://books.apple.com/us/book/id6814823041",
     blurb:
       "In a world where the sea lies at the heart of everything, where humans share its waters with mermaids, sirens, and sea creatures, two souls bound to the sea find each other. \n This is their story — the story of their meeting and the journey that draws them closer. \n Filled with voyages across the sea, adventures, unfamiliar shores, and new discoveries, Mirabelle is, above all, a story of two people finding their way to each other and of the feelings that grow between them.",
