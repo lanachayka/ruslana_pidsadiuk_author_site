@@ -602,14 +602,6 @@ export const storyImages = [
 ];
 
 export const news = [
-    {
-  id: "news2",
-  title: "No One’s — December Special!",
-  descriprion:
-    "Get the ebook for just $0.99 on Amazon.",
-  imageUrl: "/covers/no_ones.jpg",
-  link: "/books/no_ones",
-},
   {
     id: "news1",
     title: "Mirabelle — Pre-Order Now Open!",
